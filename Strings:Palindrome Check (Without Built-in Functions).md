@@ -13,8 +13,18 @@ To write a Python program to check whether the string `"google"` is a **palindro
 
 ## 🧾 Program
 
-Add code here
+s = "google"
+
+rev = s[::-1]
+
+if s == rev:
+    print("Palindrome")
+else:
+    print("Not a Palindrome")
+
 
 ## Output
+<img width="271" height="63" alt="image" src="https://github.com/user-attachments/assets/33e47829-508c-4059-bbd3-6b118ec564c8" />
 
 ## Result
+Thus, To write a Python program to check whether the string "google" is a palindrome or not, without using built-in palindrome checking functions is done.
